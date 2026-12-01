@@ -1,118 +1,204 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#11110f" />
-    <meta
-      name="description"
-      content="Youyang Qu - model inference acceleration and deployment optimization, with a focus on efficient visual generation systems."
-    />
-    <title>Youyang Qu - Model inference and deployment optimization</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="styles.css?v=20261105-3" />
-  </head>
-
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Youyang Qu’s open-source work on generative model inference, music and voice conversion, and desktop apps for local image generation.">
+    <title>Youyang Qu · Model Inference and Deployment</title>
+  <link rel="stylesheet" href="styles.css?v=dd3106c331c0"></head>
   <body>
-    <div class="site-shell">
-      <header class="site-header">
-        <a class="brand" href="#top" aria-label="Youyang Qu home">
-          <span class="brand-mark">q6</span>
-          <span class="brand-name">Youyang Qu</span>
-        </a>
-        <nav class="nav" aria-label="Primary navigation">
-          <a href="#work">Work</a>
-          <a href="#contact">Contact</a>
-        </nav>
-        <a class="header-link" href="https://github.com/q6y6y6" target="_blank" rel="noreferrer">
-          GitHub <span aria-hidden="true">-&gt;</span>
-        </a>
-      </header>
-
-      <main id="top">
-        <section class="hero section-grid" aria-labelledby="hero-title">
-          <div class="hero-copy">
-            <div class="profile-chip">
-              <img src="assets/youyang-qu.jpg" alt="Portrait of Youyang Qu" />
-              <div>
-                <h1 id="hero-title">Youyang Qu</h1>
-              </div>
-            </div>
-            <p class="hero-intro">
-              My research focuses on model inference acceleration and deployment optimization,
-              particularly for efficient visual generation systems.
-            </p>
-            <div class="hero-actions">
-              <a class="button button-primary" href="#work">See featured contribution <span aria-hidden="true">v</span></a>
-              <a class="button button-quiet" href="https://github.com/q6y6y6" target="_blank" rel="noreferrer">Open GitHub <span aria-hidden="true">-&gt;</span></a>
-            </div>
-          </div>
-
-          <div class="hero-visual" aria-label="LightX2V project preview">
-            <div class="visual-label">01 / open-source contribution</div>
-            <div class="visual-frame">
-              <div class="visual-topline"><span>LIGHTX2V</span><span>IMAGE -&gt; VIDEO</span></div>
-              <div class="visual-image-wrap">
-                <img
-                  src="https://raw.githubusercontent.com/q6y6y6/LightX2V/main/assets/img_lightx2v.png"
-                  alt="LightX2V project artwork"
-                />
-              </div>
-              <div class="visual-caption">
-                <span>Fast inference for generative vision</span>
-                <span class="visual-arrow" aria-hidden="true">-&gt;</span>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section class="content-section" id="work" aria-labelledby="work-title">
-          <h2 class="contributions-title" id="work-title">Contributions</h2>
-
-          <article class="project-feature">
-            <div class="project-index">01</div>
-            <div class="project-main">
-              <div class="project-heading">
-                <div>
-                  <p class="project-kicker">Open-source contribution</p>
-                  <h3>LightX2V</h3>
-                </div>
-                <a class="icon-link" href="https://github.com/ModelTC/LightX2V" target="_blank" rel="noreferrer" aria-label="Open the official LightX2V repository on GitHub">-&gt;</a>
-              </div>
-              <p class="project-description">
-                I contribute to LightX2V, a lightweight image and video generation inference framework for turning different input modalities into visual output. It covers text-to-video, image-to-video, text-to-image, and image editing workflows.
-              </p>
-              <div class="tag-list" aria-label="Technologies used">
-                <span>Python</span><span>C++</span><span>CUDA</span><span>Inference</span><span>Generative AI</span>
-              </div>
-              <div class="project-links">
-                <a href="https://github.com/ModelTC/LightX2V" target="_blank" rel="noreferrer">Repository <span aria-hidden="true">-&gt;</span></a>
-                <a href="https://x2v.light-ai.top/generate" target="_blank" rel="noreferrer">Try the demo <span aria-hidden="true">-&gt;</span></a>
-                <a href="https://lightx2v-en.readthedocs.io/en/latest/" target="_blank" rel="noreferrer">Read the docs <span aria-hidden="true">-&gt;</span></a>
-              </div>
-            </div>
-          </article>
-        </section>
-
-        <section class="contact-section" id="contact" aria-labelledby="contact-title">
-          <div class="contact-card">
-            <div>
-              <p class="eyebrow">Open channel</p>
-              <h2 id="contact-title">Let's make models run<br /><em>lighter.</em></h2>
-            </div>
-            <div class="contact-actions">
-              <a class="contact-link" href="https://github.com/q6y6y6" target="_blank" rel="noreferrer">GitHub <span>-&gt;</span></a>
-              <a class="contact-link" href="mailto:elias_assistant@163.com">elias_assistant@163.com <span>-&gt;</span></a>
-            </div>
-          </div>
-        </section>
-      </main>
-
+    <header>
+  <nav aria-label="Main navigation"><a href="#about">About</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+</header>
+    <main><div id="hero" class="relative isolate overflow-hidden bg-white py-24 md:h-screen" style="--accent-color: #1d4ed8" data-astro-cid-bbe6dxrz>
+  <!-- Gradient overlay -->
+  <div class="absolute inset-0 -z-10" style="background: radial-gradient(ellipse 800px 1200px at 0% 0%, #1d4ed840 0%, #1d4ed825 20%, #1d4ed810 40%, rgba(255, 255, 255, 0.3) 70%, rgba(255, 255, 255, 0.8) 90%, white 100%)" data-astro-cid-bbe6dxrz>
+  </div>
+  <svg aria-hidden="true" class="absolute inset-0 -z-10 size-full stroke-gray-200 [mask-image:radial-gradient(100%_100%_at_top_right,white,transparent)]" data-astro-cid-bbe6dxrz>
+    <defs data-astro-cid-bbe6dxrz>
+      <pattern x="50%" y="-1" id="0787a7c5-978c-4f66-83c7-11c213f99cb7" width="200" height="200" patternUnits="userSpaceOnUse" data-astro-cid-bbe6dxrz>
+        <path d="M.5 200V.5H200" fill="none" data-astro-cid-bbe6dxrz></path>
+      </pattern>
+      <pattern id="programming-symbols" x="0" y="0" width="400" height="400" patternUnits="userSpaceOnUse" data-astro-cid-bbe6dxrz>
+        <text x="50" y="50" fill="#1d4ed8" font-family="monospace" font-size="24" transform="rotate(-15)" data-astro-cid-bbe6dxrz>&lt;/&gt;</text>
+        <text x="150" y="100" fill="#1d4ed8" font-family="monospace" font-size="20" transform="rotate(10)" data-astro-cid-bbe6dxrz></text>
+        <text x="250" y="80" fill="#1d4ed8" font-family="monospace" font-size="18" transform="rotate(-5)" data-astro-cid-bbe6dxrz>=&gt;</text>
+        <text x="100" y="200" fill="#1d4ed8" font-family="monospace" font-size="22" transform="rotate(15)" data-astro-cid-bbe6dxrz>[]</text>
+        <text x="300" y="180" fill="#1d4ed8" font-family="monospace" font-size="20" transform="rotate(-10)" data-astro-cid-bbe6dxrz>&lt;&gt;</text>
+        <text x="200" y="250" fill="#1d4ed8" font-family="monospace" font-size="24" transform="rotate(5)" data-astro-cid-bbe6dxrz>()</text>
+        <text x="50" y="320" fill="#1d4ed8" font-family="monospace" font-size="18" transform="rotate(-8)" data-astro-cid-bbe6dxrz>::</text>
+        <text x="350" y="300" fill="#1d4ed8" font-family="monospace" font-size="22" transform="rotate(12)" data-astro-cid-bbe6dxrz>==</text>
+        <text x="150" y="350" fill="#1d4ed8" font-family="monospace" font-size="20" transform="rotate(-15)" data-astro-cid-bbe6dxrz>++</text>
+        <text x="250" y="370" fill="#1d4ed8" font-family="monospace" font-size="24" transform="rotate(8)" data-astro-cid-bbe6dxrz>;</text>
+      </pattern>
+    </defs>
+    <rect fill="url(#programming-symbols)" width="100%" height="100%" opacity="0.2" data-astro-cid-bbe6dxrz></rect>
+    <rect fill="url(#0787a7c5-978c-4f66-83c7-11c213f99cb7)" width="100%" height="100%" stroke-width="0" data-astro-cid-bbe6dxrz></rect>
+  </svg>
+  <div class="h-full mx-auto p-8 sm:p-12 md:p-24 flex items-center" data-astro-cid-bbe6dxrz>
+    <div data-astro-cid-bbe6dxrz>
+      <h2 class="text-pretty text-xl sm:text-2xl md:text-5xl font-bold tracking-tight text-gray-700 animate-fade-in" data-astro-cid-bbe6dxrz>
+        Hello!
+      </h2>
+      <h1 class="mt-6 sm:mt-8 md:mt-10 text-pretty text-4xl sm:text-5xl md:text-6xl lg:text-8xl font-bold tracking-tight text-gray-800 animate-fade-in animation-delay-200" data-astro-cid-bbe6dxrz>
+        I’m <span style="color:#1d4ed8" data-astro-cid-bbe6dxrz>Youyang Qu</span>
+      </h1>
+      <p class="mt-4 sm:mt-6 md:mt-8 text-pretty text-base sm:text-lg md:text-xl/8 font-medium text-gray-600 animate-fade-in animation-delay-400" data-astro-cid-bbe6dxrz>
+        I work on making image and video generation models run faster and easier to deploy.
+      </p>
     </div>
-  </body>
-</html>
+  </div>
+  <div class="absolute bottom-0 left-0 right-0 p-8 sm:p-12 md:p-24 flex gap-x-4 sm:gap-x-6 md:gap-x-8 text-gray-700 animate-fade-in animation-delay-600" data-astro-cid-bbe6dxrz>
+    <a href="mailto:elias_assistant@163.com" aria-label="Send email" class="transition-colors duration-300 hover:text-[var(--accent-color)]" data-astro-cid-bbe6dxrz>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-6 w-6 sm:h-7 sm:w-7 md:h-8 md:w-8" data-astro-cid-bbe6dxrz>
+            <path stroke="none" d="M0 0h24v24H0z" fill="none" data-astro-cid-bbe6dxrz></path>
+            <path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10z" data-astro-cid-bbe6dxrz></path>
+            <path d="M3 7l9 6l9 -6" data-astro-cid-bbe6dxrz></path>
+          </svg>
+        </a>
+    <a href="https://github.com/q6y6y6" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="transition-colors duration-300 hover:text-[var(--accent-color)]" data-astro-cid-bbe6dxrz>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-6 w-6 sm:h-7 sm:w-7 md:h-8 md:w-8" data-astro-cid-bbe6dxrz>
+
+              <path stroke="none" d="M0 0h24v24H0z" fill="none" data-astro-cid-bbe6dxrz></path>
+              <path d="M9 19c-4.3 1.4 -4.3 -2.5 -6 -3m12 5v-3.5c0 -1 .1 -1.4 -.5 -2c2.8 -.3 5.5 -1.4 5.5 -6a4.6 4.6 0 0 0 -1.3 -3.2a4.2 4.2 0 0 0 -.1 -3.2s-1.1 -.3 -3.5 1.3a12.3 12.3 0 0 0 -6.2 0c-2.4 -1.6 -3.5 -1.3 -3.5 -1.3a4.2 4.2 0 0 0 -.1 3.2a4.6 4.6 0 0 0 -1.3 3.2c0 4.6 2.7 5.7 5.5 6c-.6 .6 -.6 1.2 -.5 2v3.5" data-astro-cid-bbe6dxrz></path>
+
+          </svg>
+        </a>
+  </div>
+</div><section id="about" class="p-8 sm:p-12 md:p-16 lg:p-24">
+  <div>
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 items-start">
+      <div class="lg:col-span-4">
+        <h2 class="text-3xl sm:text-4xl md:text-5xl xl:text-7xl font-bold text-gray-900">
+          About
+        </h2>
+        <div class="w-[75px] h-[5px] mt-2 rounded-full" style="background-color: #1d4ed8">
+        </div>
+      </div>
+
+      <div class="lg:col-span-8 space-y-8">
+        <p class="text-lg sm:text-xl md:text-2xl leading-relaxed text-gray-600">
+          I study Information and Computing Science at Beihang University. At LightX2V, I worked on MiniMax-H3 inference on Apple silicon and helped bring quantized Qwen-Image models to NVIDIA and AMD GPUs. I lead development and maintenance of the LightX2V desktop apps for Mac and Windows. I’m also one of the main developers of LightMusic, an open-source project for music restyling and voice conversion.
+        </p>
+
+        <div class="pt-4">
+          <div class="flex flex-wrap gap-3">
+            <span class="px-3 sm:px-4 py-1.5 sm:py-2 bg-gray-100 text-gray-800 rounded-full text-sm sm:text-base md:text-lg font-medium hover:bg-gray-200 transition-colors duration-200">
+                  Model quantization
+                </span><span class="px-3 sm:px-4 py-1.5 sm:py-2 bg-gray-100 text-gray-800 rounded-full text-sm sm:text-base md:text-lg font-medium hover:bg-gray-200 transition-colors duration-200">
+                  Desktop apps
+                </span><span class="px-3 sm:px-4 py-1.5 sm:py-2 bg-gray-100 text-gray-800 rounded-full text-sm sm:text-base md:text-lg font-medium hover:bg-gray-200 transition-colors duration-200">
+                  Music generation
+                </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section><section id="projects" class="p-8 sm:p-12 md:p-16 lg:p-24">
+  <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 items-start">
+    <div class="lg:col-span-4">
+      <h2 class="text-3xl sm:text-4xl md:text-5xl xl:text-7xl font-bold text-gray-900">Projects</h2>
+      <div class="w-[75px] h-[5px] mt-2 rounded-full" style="background-color: #1d4ed8"></div>
+    </div>
+    <ol class="lg:col-span-8 space-y-6">
+      <li class="rounded-2xl bg-gray-50 border border-gray-200 p-5 sm:p-8 space-y-4">
+          <div class="flex flex-wrap items-center gap-3">
+            <span class="font-mono text-blue-700" aria-hidden="true">01</span>
+            <span class="rounded-full bg-blue-50 px-3 py-1 text-sm text-blue-800">Contributor</span>
+          </div>
+          <h3 class="text-xl sm:text-2xl font-bold"><a class="project-name" href="https://github.com/ModelTC/LightX2V">LightX2V</a></h3>
+
+          <div class="space-y-1">
+              <h4 class="font-semibold text-gray-900">MiniMax-H3 on Apple silicon</h4>
+              <p class="text-base sm:text-lg text-gray-600">
+                I adapted the MPS backend to run MiniMax-H3 audio and video generation, then added Metal INT8 inference for the main projection layers while keeping precision-sensitive layers in floating point.
+                <a class="ml-2 whitespace-nowrap text-sm text-blue-700 hover:underline" href="https://github.com/ModelTC/LightX2V/pull/1497" aria-label="View merged pull request #1497">#1497</a><a class="ml-2 whitespace-nowrap text-sm text-blue-700 hover:underline" href="https://github.com/ModelTC/LightX2V/pull/1672" aria-label="View merged pull request #1672">#1672</a>
+              </p>
+            </div><div class="space-y-1">
+              <h4 class="font-semibold text-gray-900">Quantized Qwen-Image inference on NVIDIA and AMD GPUs</h4>
+              <p class="text-base sm:text-lg text-gray-600">
+                I added support for prequantized INT8 weights in Qwen-Image-2.1 Turbo and verified image generation on Windows with both CUDA and ROCm.
+                <a class="ml-2 whitespace-nowrap text-sm text-blue-700 hover:underline" href="https://github.com/ModelTC/LightX2V/pull/1767" aria-label="View merged pull request #1767">#1767</a>
+              </p>
+            </div><div class="space-y-1">
+
+              <p class="text-sm text-gray-600">
+                Earlier, I integrated RoboDojo for closed-loop evaluation of FastWAM in robot simulation.
+                <a class="ml-2 whitespace-nowrap text-sm text-blue-700 hover:underline" href="https://github.com/ModelTC/LightX2V/pull/1387" aria-label="View merged pull request #1387">#1387</a>
+              </p>
+            </div>
+        </li><li class="rounded-2xl bg-gray-50 border border-gray-200 p-5 sm:p-8 space-y-4">
+          <div class="flex flex-wrap items-center gap-3">
+            <span class="font-mono text-blue-700" aria-hidden="true">02</span>
+            <span class="rounded-full bg-blue-50 px-3 py-1 text-sm text-blue-800">Core developer</span>
+          </div>
+          <h3 class="text-xl sm:text-2xl font-bold"><a class="project-name" href="https://github.com/ModelTC/LightMusic">LightMusic</a></h3>
+          <p class="text-base sm:text-lg text-gray-600">LightMusic is an open-source project for music restyling and voice conversion. I helped build lead vocal conversion so users can change the singer’s voice while preserving the original arrangement and backing harmonies.</p>
+
+        </li><li class="rounded-2xl bg-gray-50 border border-gray-200 p-5 sm:p-8 space-y-4">
+          <div class="flex flex-wrap items-center gap-3">
+            <span class="font-mono text-blue-700" aria-hidden="true">03</span>
+            <span class="rounded-full bg-blue-50 px-3 py-1 text-sm text-blue-800">Lead developer and maintainer</span>
+          </div>
+          <h3 class="text-xl sm:text-2xl font-bold"><a class="project-name" href="https://github.com/ModelTC/LightX2V-Mac-App">LightX2V-Mac-App</a></h3>
+          <p class="text-base sm:text-lg text-gray-600">A native desktop app for Macs with Apple silicon. Generate images locally from text prompts or use an existing image as a starting point.</p>
+
+        </li><li class="rounded-2xl bg-gray-50 border border-gray-200 p-5 sm:p-8 space-y-4">
+          <div class="flex flex-wrap items-center gap-3">
+            <span class="font-mono text-blue-700" aria-hidden="true">04</span>
+            <span class="rounded-full bg-blue-50 px-3 py-1 text-sm text-blue-800">Lead developer and maintainer</span>
+          </div>
+          <h3 class="text-xl sm:text-2xl font-bold"><a class="project-name" href="https://github.com/ModelTC/LightX2V-Windows-App">LightX2V-Windows-App</a></h3>
+          <p class="text-base sm:text-lg text-gray-600">A native desktop app for Windows PCs. Generate images locally from text prompts or use an existing image as a starting point.</p>
+
+        </li>
+    </ol>
+  </div>
+</section><section id="education" class="p-8 sm:p-12 md:p-16 lg:p-24">
+      <div>
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 items-start">
+          <div class="lg:col-span-4">
+            <h2 class="text-3xl sm:text-4xl md:text-5xl xl:text-7xl font-bold text-gray-900">
+              Education
+            </h2>
+            <div class="w-[75px] h-[5px] mt-2 rounded-full" style="background-color: #1d4ed8"></div>
+          </div>
+
+          <div class="lg:col-span-8">
+            <div class="space-y-8">
+              <div class="bg-white rounded-lg shadow-sm border border-gray-100 p-4 sm:p-5 md:p-6 hover:shadow-md transition-shadow duration-300">
+                  <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between mb-4">
+                    <div>
+                      <h3 class="text-lg sm:text-xl font-semibold text-gray-900">
+                        Beihang University (BUAA)
+                      </h3>
+                      <p class="text-base sm:text-lg" style="color: #1d4ed8">
+                        Bachelor’s degree in Information and Computing Science (in progress)
+                      </p>
+                    </div>
+                    <span class="text-xs sm:text-sm text-gray-500 mt-2 sm:mt-0">
+                      2023–2027
+                    </span>
+                  </div>
+
+                  <ul class="space-y-2">
+                    <li class="flex items-start">
+                        <span class="inline-block w-1.5 h-1.5 rounded-full bg-gray-400 mt-2 mr-3 flex-shrink-0"></span>
+                        <span class="text-sm sm:text-base text-gray-600">
+                          National Scholarship, 2024
+                        </span>
+                      </li>
+                  </ul>
+                </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section></main>
+    <footer id="contact">
+  <h2>Contact</h2>
+  <div><p>If you’re working on model quantization or deployment across different hardware, I’d love to hear from you.</p>
+  <div class="contacts"><a href="mailto:elias_assistant@163.com">elias_assistant@163.com</a><a href="https://github.com/q6y6y6">GitHub · q6y6y6</a></div></div>
+</footer>
+  </body></html>

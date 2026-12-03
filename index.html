@@ -5,11 +5,42 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Youyang Qu’s open-source work on generative model inference, music and voice conversion, and desktop apps for local image generation.">
     <title>Youyang Qu · Model Inference and Deployment</title>
-  <link rel="stylesheet" href="styles.css?v=715982e016da"></head>
+  <link rel="stylesheet" href="styles.css?v=7d982cb4905b"></head>
   <body>
-    <header>
-  <nav aria-label="Main navigation"><a href="#about">About</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+    <header id="header" class="fixed top-0 left-0 right-0 z-50  transition-all duration-300" data-astro-cid-3ef6ksr2>
+  <nav class="max-w-7xl mx-auto px-8 py-4" data-astro-cid-3ef6ksr2>
+    <ul class="flex items-center gap-8 justify-center" data-astro-cid-3ef6ksr2>
+      <li data-astro-cid-3ef6ksr2>
+        <a href="#about" class="text-gray-700 hover:text-black transition-colors font-medium" data-astro-cid-3ef6ksr2>
+          About
+        </a>
+      </li>
+      <li data-astro-cid-3ef6ksr2>
+            <a href="#projects" class="text-gray-700 hover:text-black transition-colors font-medium" data-astro-cid-3ef6ksr2>
+              Projects
+            </a>
+          </li>
+
+      <li data-astro-cid-3ef6ksr2>
+            <a href="#education" class="text-gray-700 hover:text-black transition-colors font-medium" data-astro-cid-3ef6ksr2>
+              Education
+            </a>
+          </li>
+    <li data-astro-cid-3ef6ksr2><a href="#contact" class="text-gray-700 hover:text-black font-medium" data-astro-cid-3ef6ksr2>Contact</a></li>
+    </ul>
+  </nav>
 </header>
+
+<script>
+  window.addEventListener("scroll", () => {
+    const header = document.getElementById("header");
+    if (window.scrollY > 100) {
+      header?.classList.add("bg-white/80", "backdrop-blur-sm");
+    } else {
+      header?.classList.remove("bg-white/80", "backdrop-blur-sm");
+    }
+  });
+</script>
     <main><div id="hero" class="relative isolate overflow-hidden bg-white py-24 md:h-screen" style="--accent-color: #1d4ed8" data-astro-cid-bbe6dxrz>
   <!-- Gradient overlay -->
   <div class="absolute inset-0 -z-10" style="background: radial-gradient(ellipse 800px 1200px at 0% 0%, #1d4ed840 0%, #1d4ed825 20%, #1d4ed810 40%, rgba(255, 255, 255, 0.3) 70%, rgba(255, 255, 255, 0.8) 90%, white 100%)" data-astro-cid-bbe6dxrz>
@@ -96,64 +127,111 @@
     </div>
   </div>
 </section><section id="projects" class="p-8 sm:p-12 md:p-16 lg:p-24">
-  <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 items-start">
-    <div class="lg:col-span-4">
-      <h2 class="text-3xl sm:text-4xl md:text-5xl xl:text-7xl font-bold text-gray-900">Projects</h2>
-      <div class="w-[75px] h-[5px] mt-2 rounded-full" style="background-color: #1d4ed8"></div>
-    </div>
-    <ol class="lg:col-span-8 space-y-6">
-      <li class="relative rounded-2xl bg-gray-50 border border-gray-200 p-5 sm:p-8 space-y-4">
-          <div class="flex flex-wrap items-center gap-3 pr-14">
-            <span class="font-mono text-blue-700" aria-hidden="true">01</span>
-            <span class="rounded-full bg-blue-50 px-3 py-1 text-sm text-blue-800">Contributor</span>
+      <div>
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 items-start">
+          <div class="lg:col-span-4">
+            <h2 class="text-3xl sm:text-4xl md:text-5xl xl:text-7xl font-bold text-gray-900">
+              Projects
+            </h2>
+            <div class="w-[75px] h-[5px] mt-2 rounded-full" style="background-color: #1d4ed8"></div>
           </div>
-          <h3 class="text-xl sm:text-2xl font-bold"><a class="project-name" href="https://github.com/ModelTC/LightX2V" aria-label="View LightX2V on GitHub">
-            LightX2V
-            <span class="repo-arrow" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"></path></svg>
-            </span>
-          </a></h3>
-          <p class="text-base sm:text-lg text-gray-600">I brought MiniMax-H3 to Apple silicon with MPS and Metal INT8, and added Qwen-Image INT8 inference on NVIDIA and AMD GPUs. Earlier, I integrated RoboDojo for FastWAM evaluation.</p>
-        </li><li class="relative rounded-2xl bg-gray-50 border border-gray-200 p-5 sm:p-8 space-y-4">
-          <div class="flex flex-wrap items-center gap-3 pr-14">
-            <span class="font-mono text-blue-700" aria-hidden="true">02</span>
-            <span class="rounded-full bg-blue-50 px-3 py-1 text-sm text-blue-800">Core developer</span>
+
+          <div class="lg:col-span-8">
+            <div class="space-y-8">
+              <div class="group relative">
+                    <a href="https://github.com/ModelTC/LightX2V" target="_blank" rel="noopener noreferrer" class="project-card block relative p-4 sm:p-6 md:p-8 bg-gray-50 rounded-xl sm:rounded-2xl border border-gray-200 transition-all duration-300 hover:bg-white hover:shadow-xl hover:border-gray-300 hover:-translate-y-1"><div class="absolute top-4 right-4 sm:top-6 sm:right-6 md:top-8 md:right-8 w-10 h-10 sm:w-11 sm:h-11 md:w-12 md:h-12 flex items-center justify-center bg-gray-900 rounded-full text-white transition-all duration-300 group-hover:bg-gray-700">
+                          <svg class="w-4 h-4 sm:w-4.5 sm:h-4.5 md:w-5 md:h-5 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 17L17 7M17 7H7M17 7V17"></path>
+                          </svg>
+                        </div><div class="space-y-4">
+                        <div>
+                          <span class="text-sm font-mono" style="color:#1d4ed8">
+                            01
+                          </span>
+                          <h3 class="pr-12 break-words text-xl sm:text-2xl font-bold text-gray-900 mt-1">
+                            LightX2V
+                          </h3>
+                        </div>
+
+                        <p class="text-base sm:text-lg text-gray-600 leading-relaxed pr-12 sm:pr-14 md:pr-16">
+                          I brought MiniMax-H3 to Apple silicon with MPS and Metal INT8, and added Qwen-Image INT8 inference on NVIDIA and AMD GPUs. Earlier, I integrated RoboDojo for FastWAM evaluation.
+                        </p>
+
+                        <span class="inline-block rounded-lg bg-gray-900 px-3 py-1.5 text-sm font-medium text-white">Contributor</span>
+                      </div>
+                    </a>
+                  </div><div class="group relative">
+                    <a href="https://github.com/ModelTC/LightMusic" target="_blank" rel="noopener noreferrer" class="project-card block relative p-4 sm:p-6 md:p-8 bg-gray-50 rounded-xl sm:rounded-2xl border border-gray-200 transition-all duration-300 hover:bg-white hover:shadow-xl hover:border-gray-300 hover:-translate-y-1"><div class="absolute top-4 right-4 sm:top-6 sm:right-6 md:top-8 md:right-8 w-10 h-10 sm:w-11 sm:h-11 md:w-12 md:h-12 flex items-center justify-center bg-gray-900 rounded-full text-white transition-all duration-300 group-hover:bg-gray-700">
+                          <svg class="w-4 h-4 sm:w-4.5 sm:h-4.5 md:w-5 md:h-5 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 17L17 7M17 7H7M17 7V17"></path>
+                          </svg>
+                        </div><div class="space-y-4">
+                        <div>
+                          <span class="text-sm font-mono" style="color:#1d4ed8">
+                            02
+                          </span>
+                          <h3 class="pr-12 break-words text-xl sm:text-2xl font-bold text-gray-900 mt-1">
+                            LightMusic
+                          </h3>
+                        </div>
+
+                        <p class="text-base sm:text-lg text-gray-600 leading-relaxed pr-12 sm:pr-14 md:pr-16">
+                          I helped build lead vocal conversion that preserves the original arrangement and backing harmonies.
+                        </p>
+
+                        <span class="inline-block rounded-lg bg-gray-900 px-3 py-1.5 text-sm font-medium text-white">Core developer</span>
+                      </div>
+                    </a>
+                  </div><div class="group relative">
+                    <a href="https://github.com/ModelTC/LightX2V-Mac-App" target="_blank" rel="noopener noreferrer" class="project-card block relative p-4 sm:p-6 md:p-8 bg-gray-50 rounded-xl sm:rounded-2xl border border-gray-200 transition-all duration-300 hover:bg-white hover:shadow-xl hover:border-gray-300 hover:-translate-y-1"><div class="absolute top-4 right-4 sm:top-6 sm:right-6 md:top-8 md:right-8 w-10 h-10 sm:w-11 sm:h-11 md:w-12 md:h-12 flex items-center justify-center bg-gray-900 rounded-full text-white transition-all duration-300 group-hover:bg-gray-700">
+                          <svg class="w-4 h-4 sm:w-4.5 sm:h-4.5 md:w-5 md:h-5 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 17L17 7M17 7H7M17 7V17"></path>
+                          </svg>
+                        </div><div class="space-y-4">
+                        <div>
+                          <span class="text-sm font-mono" style="color:#1d4ed8">
+                            03
+                          </span>
+                          <h3 class="pr-12 break-words text-xl sm:text-2xl font-bold text-gray-900 mt-1">
+                            LightX2V-Mac-App
+                          </h3>
+                        </div>
+
+                        <p class="text-base sm:text-lg text-gray-600 leading-relaxed pr-12 sm:pr-14 md:pr-16">
+                          A native app for Macs with Apple silicon that generates images locally from text or an existing image.
+                        </p>
+
+                        <span class="inline-block rounded-lg bg-gray-900 px-3 py-1.5 text-sm font-medium text-white">Lead developer and maintainer</span>
+                      </div>
+                    </a>
+                  </div><div class="group relative">
+                    <a href="https://github.com/ModelTC/LightX2V-Windows-App" target="_blank" rel="noopener noreferrer" class="project-card block relative p-4 sm:p-6 md:p-8 bg-gray-50 rounded-xl sm:rounded-2xl border border-gray-200 transition-all duration-300 hover:bg-white hover:shadow-xl hover:border-gray-300 hover:-translate-y-1"><div class="absolute top-4 right-4 sm:top-6 sm:right-6 md:top-8 md:right-8 w-10 h-10 sm:w-11 sm:h-11 md:w-12 md:h-12 flex items-center justify-center bg-gray-900 rounded-full text-white transition-all duration-300 group-hover:bg-gray-700">
+                          <svg class="w-4 h-4 sm:w-4.5 sm:h-4.5 md:w-5 md:h-5 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 17L17 7M17 7H7M17 7V17"></path>
+                          </svg>
+                        </div><div class="space-y-4">
+                        <div>
+                          <span class="text-sm font-mono" style="color:#1d4ed8">
+                            04
+                          </span>
+                          <h3 class="pr-12 break-words text-xl sm:text-2xl font-bold text-gray-900 mt-1">
+                            LightX2V-Windows-App
+                          </h3>
+                        </div>
+
+                        <p class="text-base sm:text-lg text-gray-600 leading-relaxed pr-12 sm:pr-14 md:pr-16">
+                          A native app for Windows PCs that generates images locally from text or an existing image.
+                        </p>
+
+                        <span class="inline-block rounded-lg bg-gray-900 px-3 py-1.5 text-sm font-medium text-white">Lead developer and maintainer</span>
+                      </div>
+                    </a>
+                  </div>
+            </div>
           </div>
-          <h3 class="text-xl sm:text-2xl font-bold"><a class="project-name" href="https://github.com/ModelTC/LightMusic" aria-label="View LightMusic on GitHub">
-            LightMusic
-            <span class="repo-arrow" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"></path></svg>
-            </span>
-          </a></h3>
-          <p class="text-base sm:text-lg text-gray-600">I helped build lead vocal conversion that preserves the original arrangement and backing harmonies.</p>
-        </li><li class="relative rounded-2xl bg-gray-50 border border-gray-200 p-5 sm:p-8 space-y-4">
-          <div class="flex flex-wrap items-center gap-3 pr-14">
-            <span class="font-mono text-blue-700" aria-hidden="true">03</span>
-            <span class="rounded-full bg-blue-50 px-3 py-1 text-sm text-blue-800">Lead developer and maintainer</span>
-          </div>
-          <h3 class="text-xl sm:text-2xl font-bold"><a class="project-name" href="https://github.com/ModelTC/LightX2V-Mac-App" aria-label="View LightX2V-Mac-App on GitHub">
-            LightX2V-Mac-App
-            <span class="repo-arrow" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"></path></svg>
-            </span>
-          </a></h3>
-          <p class="text-base sm:text-lg text-gray-600">A native app for Macs with Apple silicon that generates images locally from text or an existing image.</p>
-        </li><li class="relative rounded-2xl bg-gray-50 border border-gray-200 p-5 sm:p-8 space-y-4">
-          <div class="flex flex-wrap items-center gap-3 pr-14">
-            <span class="font-mono text-blue-700" aria-hidden="true">04</span>
-            <span class="rounded-full bg-blue-50 px-3 py-1 text-sm text-blue-800">Lead developer and maintainer</span>
-          </div>
-          <h3 class="text-xl sm:text-2xl font-bold"><a class="project-name" href="https://github.com/ModelTC/LightX2V-Windows-App" aria-label="View LightX2V-Windows-App on GitHub">
-            LightX2V-Windows-App
-            <span class="repo-arrow" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"></path></svg>
-            </span>
-          </a></h3>
-          <p class="text-base sm:text-lg text-gray-600">A native app for Windows PCs that generates images locally from text or an existing image.</p>
-        </li>
-    </ol>
-  </div>
-</section><section id="education" class="p-8 sm:p-12 md:p-16 lg:p-24">
+        </div>
+      </div>
+    </section><section id="education" class="p-8 sm:p-12 md:p-16 lg:p-24">
       <div>
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 items-start">
           <div class="lg:col-span-4">
@@ -194,9 +272,59 @@
         </div>
       </div>
     </section></main>
-    <footer id="contact">
-  <h2>Contact</h2>
-  <div><p>If you’re working on model quantization or deployment across different hardware, I’d love to hear from you.</p>
-  <div class="contacts"><a href="mailto:elias_assistant@163.com">elias_assistant@163.com</a><a href="https://github.com/q6y6y6">GitHub · q6y6y6</a></div></div>
+    <footer id="contact" class="relative bg-gray-50 border-t border-gray-200">
+  <div class="mx-auto max-w-6xl px-6 py-12 lg:px-8">
+    <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-8">
+      <div class="flex flex-col gap-4">
+        <h3 class="text-2xl font-bold text-gray-800">
+          Youyang Qu
+        </h3>
+        <p class="text-base text-gray-600">
+          Model Inference and Deployment
+        </p>
+        <div class="flex gap-x-6">
+          <a href="mailto:elias_assistant@163.com" aria-label="Email" class="text-gray-600 transition-colors duration-300 hover:text-[var(--accent-color)]" style="--accent-color: #1d4ed8">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-6 w-6">
+              <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+              <path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10z"></path>
+              <path d="M3 7l9 6l9 -6"></path>
+            </svg>
+          </a>
+
+
+          <a href="https://github.com/q6y6y6" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="text-gray-600 transition-colors duration-300 hover:text-[var(--accent-color)]" style="--accent-color: #1d4ed8">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-6 w-6"><path stroke="none" d="M0 0h24v24H0z" fill="none"></path><path d="M9 19c-4.3 1.4 -4.3 -2.5 -6 -3m12 5v-3.5c0 -1 .1 -1.4 -.5 -2c2.8 -.3 5.5 -1.4 5.5 -6a4.6 4.6 0 0 0 -1.3 -3.2a4.2 4.2 0 0 0 -.1 -3.2s-1.1 -.3 -3.5 1.3a12.3 12.3 0 0 0 -6.2 0c-2.4 -1.6 -3.5 -1.3 -3.5 -1.3a4.2 4.2 0 0 0 -.1 3.2a4.6 4.6 0 0 0 -1.3 3.2c0 4.6 2.7 5.7 5.5 6c-.6 .6 -.6 1.2 -.5 2v3.5"></path></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="flex flex-col md:items-end gap-4">
+        <nav class="flex gap-x-8">
+          <a href="#about" class="text-sm text-gray-600 hover:text-gray-800 transition-colors">About</a>
+          <a href="#projects" class="text-sm text-gray-600 hover:text-gray-800 transition-colors">
+                Projects
+              </a>
+
+          <a href="#education" class="text-sm text-gray-600 hover:text-gray-800 transition-colors">
+                Education
+              </a>
+        </nav>
+        <p class="text-sm text-gray-500">
+          © 2026
+          Youyang Qu. All rights reserved.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Decorative pattern -->
+  <div class="absolute inset-0 -z-10 overflow-hidden">
+    <svg aria-hidden="true" class="absolute bottom-0 left-0 w-full h-24 text-gray-100">
+      <pattern id="footer-pattern" x="0" y="0" width="100" height="100" patternUnits="userSpaceOnUse">
+        <path d="M0 50 Q 25 40, 50 50 T 100 50" stroke="currentColor" stroke-width="0.5" fill="none" opacity="0.4"></path>
+      </pattern>
+      <rect width="100%" height="100%" fill="url(#footer-pattern)"></rect>
+    </svg>
+  </div>
 </footer>
   </body></html>

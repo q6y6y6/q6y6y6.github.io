@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Youyang Qu’s open-source work on generative model inference, music and voice conversion, and desktop apps for local image generation.">
     <title>Youyang Qu · Model Inference and Deployment</title>
-  <link rel="stylesheet" href="styles.css?v=dd3106c331c0"></head>
+  <link rel="stylesheet" href="styles.css?v=715982e016da"></head>
   <body>
     <header>
   <nav aria-label="Main navigation"><a href="#about">About</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
@@ -44,7 +44,7 @@
         I’m <span style="color:#1d4ed8" data-astro-cid-bbe6dxrz>Youyang Qu</span>
       </h1>
       <p class="mt-4 sm:mt-6 md:mt-8 text-pretty text-base sm:text-lg md:text-xl/8 font-medium text-gray-600 animate-fade-in animation-delay-400" data-astro-cid-bbe6dxrz>
-        I want to figure out how to run generative models on the devices I have at hand.
+        How can I run generative models on my hardware?
       </p>
     </div>
   </div>
@@ -102,56 +102,54 @@
       <div class="w-[75px] h-[5px] mt-2 rounded-full" style="background-color: #1d4ed8"></div>
     </div>
     <ol class="lg:col-span-8 space-y-6">
-      <li class="rounded-2xl bg-gray-50 border border-gray-200 p-5 sm:p-8 space-y-4">
-          <div class="flex flex-wrap items-center gap-3">
+      <li class="relative rounded-2xl bg-gray-50 border border-gray-200 p-5 sm:p-8 space-y-4">
+          <div class="flex flex-wrap items-center gap-3 pr-14">
             <span class="font-mono text-blue-700" aria-hidden="true">01</span>
             <span class="rounded-full bg-blue-50 px-3 py-1 text-sm text-blue-800">Contributor</span>
           </div>
-          <h3 class="text-xl sm:text-2xl font-bold"><a class="project-name" href="https://github.com/ModelTC/LightX2V">LightX2V</a></h3>
-
-          <div class="space-y-1">
-              <h4 class="font-semibold text-gray-900">MiniMax-H3 on Apple silicon</h4>
-              <p class="text-base sm:text-lg text-gray-600">
-                I adapted the MPS backend to run MiniMax-H3 audio and video generation, then added Metal INT8 inference for the main projection layers while keeping precision-sensitive layers in floating point.
-                <a class="ml-2 whitespace-nowrap text-sm text-blue-700 hover:underline" href="https://github.com/ModelTC/LightX2V/pull/1497" aria-label="View merged pull request #1497">#1497</a><a class="ml-2 whitespace-nowrap text-sm text-blue-700 hover:underline" href="https://github.com/ModelTC/LightX2V/pull/1672" aria-label="View merged pull request #1672">#1672</a>
-              </p>
-            </div><div class="space-y-1">
-              <h4 class="font-semibold text-gray-900">Quantized Qwen-Image inference on NVIDIA and AMD GPUs</h4>
-              <p class="text-base sm:text-lg text-gray-600">
-                I added support for prequantized INT8 weights in Qwen-Image-2.1 Turbo and verified image generation on Windows with both CUDA and ROCm.
-                <a class="ml-2 whitespace-nowrap text-sm text-blue-700 hover:underline" href="https://github.com/ModelTC/LightX2V/pull/1767" aria-label="View merged pull request #1767">#1767</a>
-              </p>
-            </div><div class="space-y-1">
-
-              <p class="text-sm text-gray-600">
-                Earlier, I integrated RoboDojo for closed-loop evaluation of FastWAM in robot simulation.
-                <a class="ml-2 whitespace-nowrap text-sm text-blue-700 hover:underline" href="https://github.com/ModelTC/LightX2V/pull/1387" aria-label="View merged pull request #1387">#1387</a>
-              </p>
-            </div>
-        </li><li class="rounded-2xl bg-gray-50 border border-gray-200 p-5 sm:p-8 space-y-4">
-          <div class="flex flex-wrap items-center gap-3">
+          <h3 class="text-xl sm:text-2xl font-bold"><a class="project-name" href="https://github.com/ModelTC/LightX2V" aria-label="View LightX2V on GitHub">
+            LightX2V
+            <span class="repo-arrow" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"></path></svg>
+            </span>
+          </a></h3>
+          <p class="text-base sm:text-lg text-gray-600">I brought MiniMax-H3 to Apple silicon with MPS and Metal INT8, and added Qwen-Image INT8 inference on NVIDIA and AMD GPUs. Earlier, I integrated RoboDojo for FastWAM evaluation.</p>
+        </li><li class="relative rounded-2xl bg-gray-50 border border-gray-200 p-5 sm:p-8 space-y-4">
+          <div class="flex flex-wrap items-center gap-3 pr-14">
             <span class="font-mono text-blue-700" aria-hidden="true">02</span>
             <span class="rounded-full bg-blue-50 px-3 py-1 text-sm text-blue-800">Core developer</span>
           </div>
-          <h3 class="text-xl sm:text-2xl font-bold"><a class="project-name" href="https://github.com/ModelTC/LightMusic">LightMusic</a></h3>
-          <p class="text-base sm:text-lg text-gray-600">LightMusic is an open-source project for music restyling and voice conversion. I helped build lead vocal conversion so users can change the singer’s voice while preserving the original arrangement and backing harmonies.</p>
-
-        </li><li class="rounded-2xl bg-gray-50 border border-gray-200 p-5 sm:p-8 space-y-4">
-          <div class="flex flex-wrap items-center gap-3">
+          <h3 class="text-xl sm:text-2xl font-bold"><a class="project-name" href="https://github.com/ModelTC/LightMusic" aria-label="View LightMusic on GitHub">
+            LightMusic
+            <span class="repo-arrow" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"></path></svg>
+            </span>
+          </a></h3>
+          <p class="text-base sm:text-lg text-gray-600">I helped build lead vocal conversion that preserves the original arrangement and backing harmonies.</p>
+        </li><li class="relative rounded-2xl bg-gray-50 border border-gray-200 p-5 sm:p-8 space-y-4">
+          <div class="flex flex-wrap items-center gap-3 pr-14">
             <span class="font-mono text-blue-700" aria-hidden="true">03</span>
             <span class="rounded-full bg-blue-50 px-3 py-1 text-sm text-blue-800">Lead developer and maintainer</span>
           </div>
-          <h3 class="text-xl sm:text-2xl font-bold"><a class="project-name" href="https://github.com/ModelTC/LightX2V-Mac-App">LightX2V-Mac-App</a></h3>
-          <p class="text-base sm:text-lg text-gray-600">A native desktop app for Macs with Apple silicon. Generate images locally from text prompts or use an existing image as a starting point.</p>
-
-        </li><li class="rounded-2xl bg-gray-50 border border-gray-200 p-5 sm:p-8 space-y-4">
-          <div class="flex flex-wrap items-center gap-3">
+          <h3 class="text-xl sm:text-2xl font-bold"><a class="project-name" href="https://github.com/ModelTC/LightX2V-Mac-App" aria-label="View LightX2V-Mac-App on GitHub">
+            LightX2V-Mac-App
+            <span class="repo-arrow" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"></path></svg>
+            </span>
+          </a></h3>
+          <p class="text-base sm:text-lg text-gray-600">A native app for Macs with Apple silicon that generates images locally from text or an existing image.</p>
+        </li><li class="relative rounded-2xl bg-gray-50 border border-gray-200 p-5 sm:p-8 space-y-4">
+          <div class="flex flex-wrap items-center gap-3 pr-14">
             <span class="font-mono text-blue-700" aria-hidden="true">04</span>
             <span class="rounded-full bg-blue-50 px-3 py-1 text-sm text-blue-800">Lead developer and maintainer</span>
           </div>
-          <h3 class="text-xl sm:text-2xl font-bold"><a class="project-name" href="https://github.com/ModelTC/LightX2V-Windows-App">LightX2V-Windows-App</a></h3>
-          <p class="text-base sm:text-lg text-gray-600">A native desktop app for Windows PCs. Generate images locally from text prompts or use an existing image as a starting point.</p>
-
+          <h3 class="text-xl sm:text-2xl font-bold"><a class="project-name" href="https://github.com/ModelTC/LightX2V-Windows-App" aria-label="View LightX2V-Windows-App on GitHub">
+            LightX2V-Windows-App
+            <span class="repo-arrow" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"></path></svg>
+            </span>
+          </a></h3>
+          <p class="text-base sm:text-lg text-gray-600">A native app for Windows PCs that generates images locally from text or an existing image.</p>
         </li>
     </ol>
   </div>
